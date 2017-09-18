@@ -1,1 +1,2 @@
-Welcome to the 336-Data-Essays wiki!
+The 336-Data-Essays wiki contains each essay in full in the following pages.
+
