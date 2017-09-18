@@ -3,7 +3,11 @@ _On Collecting and Visualizing Data:_ To begin this assignment, I used the World
 Essay Text:
 [[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_gdp.png|alt=plot1]]
 
+The above scatter plot demonstrates a clear correlation between Electricity Consumption and GDP. The data points in the plot follow a general linear pattern, suggesting that higher levels of Electricity consumption per capita indicates a higher per capita GDP level. Upon further analysis, we find that the correlation between GDP and Electricity Consumption data has a p value of ____.
+
 [[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_dem.png|alt=plot2]]
+
+The plot of Electricity Consumption against Democratic Level yields very different results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. Looking at the lower-right portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita.
 
 -- In Progress --
 
