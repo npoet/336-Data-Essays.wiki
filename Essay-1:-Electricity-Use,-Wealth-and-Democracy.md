@@ -4,3 +4,7 @@ Essay Text:
 [[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_gdp.png|alt=plot1]]
 
 [[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_dem.png|alt=plot2]]
+
+-- In Progress --
+
+Completion expected before September 29th, 2017.
