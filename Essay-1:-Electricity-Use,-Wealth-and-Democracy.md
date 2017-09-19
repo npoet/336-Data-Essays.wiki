@@ -1,10 +1,14 @@
-### _Essay Text_:
 
 ***
 
+
+### Electricity Use, Wealth, and Democracy
+
+Nicholas Poet
+
 [[https://github.com/npoet/336-Data-Essays/blob/master/essay1/images/elec_gdp.png|alt=plot1]]
 
-The above scatter plot demonstrates a clear correlation between Electricity Consumption and GDP. The data points in the plot follow a general linear pattern, suggesting that higher levels of Electricity consumption per capita indicates a higher per capita GDP level. Upon further analysis, we find that the GDP and Electricity Consumption data has a very high Pearson Correlation of 0.70 (with a low p-value of 4.09e-27). This proves a (statistically significant) strong positive relationship between the two variables. The cause of this relationship, on the surface, appears to be simple math. To use more and more energy per capita requires more GDP per capita, as the additional energy costs more. However, per capita GDP growth is not necessarily the same as income growth. Income inequality has assured that a majority of the population may not see any benefits from an increase in GDP, though the per capita figure may rise. As shown in the figures below, GDP growth closely mirrored wage growth in the United States from 1945 to 1970, before outpacing it (Kenworthy). 
+The above scatter plot demonstrates a relationship between Electricity Consumption and GDP per capita. The data points in the plot follow a general linear pattern, suggesting that higher levels of Electricity consumption per capita indicates a higher per capita GDP level. Upon further analysis, we find that the GDP and Electricity Consumption data has a very high Pearson Correlation of 0.70 (with a low p-value of 4.09e-27). This proves a (statistically significant) strong positive relationship between the two variables. The cause of this relationship, on the surface, appears to be simple math. To use more and more energy requires more wealth, as the additional energy costs more. Wealth, though, is not a distinct data point. The sort of national wealth described by GDP per capita is different from the personal wealth shown in family-level income statistics. Therefore, we cannot think of per capita GDP growth in the same way as income growth, but each indicator is necessary to draw conclusions here. Rising income inequality in the late 20th and now 21st century has assured that a large percentage of the population may not see any benefits from an increase in GDP, because their wages do not rise with it. As shown in the figures below, GDP growth closely mirrored wage growth in the United States from 1945 to 1970, before greatly outpacing it (Kenworthy). 
 
 [[http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure1-version1.png]]
 [[http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure2-version1.png]]
@@ -15,7 +19,9 @@ Though a variety of postwar conditions certainly contributed to this, rising ine
 
 [[https://github.com/npoet/336-Data-Essays/blob/master/essay1/images/elec_dem.png|alt=plot2]]
 
-The plot of Electricity Consumption against Democratic Level yields very different looking results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. This concentration of larger users of electricity at the highest Democratic Level indicates there may be some sort of relationship between increased democracy and electricity usage. However, looking at the left-hand portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita. For example, the country of Bahrain (the upper-leftmost point on the plot) has a Polity2 score of -10 (the lowest possible), but is among the highest users of electricity in the data set.
+The plot of Electricity Consumption against Democratic Level yields very different looking results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. This concentration of larger users of electricity at the highest Democratic Level indicates there may be some sort of relationship between increased democracy and electricity usage. However, looking at the left-hand portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita. For example, the country of Bahrain (the upper-leftmost point on the plot) has a Polity2 score of -10 (the lowest possible), but is among the highest users of electricity in the data set. Bahrain is a major oil exporter, with oil being responsible for 86% of total budget revenues (CIA). This requires large amounts of electricity use, and as a relatively small nation by population the per capita usage numbers become skewed. This can explain the majority of countries with low Polity2 scores and high energy usage. 
+
+Each of the data sets analyzed here helps us draw conclusions about how electricity use is connected with wealth and democracy.
 
 -- In Progress --
 
@@ -36,3 +42,5 @@ Kenworthy, Lane. "GDP per Capita and Median Family Income, 1947-2007." Digital i
 Kenworthy, Lane. "Median Family Income, 1947-2007." Digital image. Economist's View. September 4, 2008. Accessed September 18, 2017. http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure2-version1.png.
 
 Piketty, Thomas, and Arthur Goldhammer. Capital in the Twenty-first Century. Cambridge Massachusetts: Belknap Press of Harvard University Press, 2014.
+
+"The World Factbook: BAHRAIN." Central Intelligence Agency. September 06, 2017. Accessed September 18, 2017. https://www.cia.gov/library/publications/the-world-factbook/geos/ba.html.
