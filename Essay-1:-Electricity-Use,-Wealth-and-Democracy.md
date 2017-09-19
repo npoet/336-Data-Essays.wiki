@@ -9,7 +9,7 @@ The above scatter plot demonstrates a clear correlation between Electricity Cons
 [[http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure1-version1.png]]
 [[http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure2-version1.png]]
 
-Though a variety of postwar conditions certainly contributed to this, rising inequality reintroduced by recession in the '70s helped wage growth to slow and remain fairly stagnant (Piketty), while GDP continues to grow at a higher rate. This leads to the conclusion that the best way to view this correlation is from the perspective of national growth; that in order to grow in x amount of gdp per capita, a nation must use y additional mWh per capita.
+Though a variety of postwar conditions certainly contributed to this, rising inequality reintroduced by recession in the '70s helped wage growth to slow and remain fairly stagnant (Piketty), while GDP continues to grow at a higher rate. This leads to the conclusion that the best way to view this correlation is from the perspective of national growth; that in order to grow in x amount of gdp per capita, a nation must use y additional mWh per capita. This additional energy usage can be viewed as a sign of output growth, as electricity is a necessary factor of production in any industry. 
 
 ***
 
