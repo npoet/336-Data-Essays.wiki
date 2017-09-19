@@ -15,7 +15,7 @@ Though a variety of postwar conditions certainly contributed to this, rising ine
 
 [[https://github.com/npoet/336-Data-Essays/blob/master/essay1/images/elec_dem.png|alt=plot2]]
 
-The plot of Electricity Consumption against Democratic Level yields very different results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. Looking at the lower-right portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita.
+The plot of Electricity Consumption against Democratic Level yields very different results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. Looking at the left-hand portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita.
 
 -- In Progress --
 
