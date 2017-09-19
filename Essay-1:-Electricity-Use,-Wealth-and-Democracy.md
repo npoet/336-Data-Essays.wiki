@@ -19,3 +19,9 @@ Completion expected before September 29th, 2017.
 ### _Sources_:
 
 _On Collecting and Visualizing Data:_ To begin this assignment, I used the World Bank Data API to collect information on GDP per Capita Figures, as well a Electricity use per Capita. Data for each is strong up to 2014, after which there are missing entries for a variety of countries. In order to assemble the most complete data sets, I chose to use the year 2014 as my focus. The data pulled from the World Bank was cleaned and parsed first into python dictionaries, then into DataFrame objects using Pandas. Data on Democratic Level was sourced from the Center for Systemic Peace INSCR Data Page, using the "Polity2" score for each nation. Using the Electricity Use data as a control set, the Dem Level and GDP sets were trimmed to match. The data is visualized using Matplotlib, and turned into a set of scatter plots. Each plot has data highlighted for the United States and World averages, as well as relevant statistical analysis including trendlines, etc. All stats used above (Pearson Correlation, etc.) were derived using the scipy stats library.
+
+Works Cited:
+
+Kenworthy, Lane. "GDP per Capita and Median Family Income, 1947-2007." Digital image. Economist's View. September 4, 2008. Accessed September 18, 2017. http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure1-version1.png.
+
+Piketty, Thomas, and Arthur Goldhammer. Capital in the Twenty-first Century. Cambridge Massachusetts: Belknap Press of Harvard University Press, 2014.
