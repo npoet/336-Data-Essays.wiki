@@ -2,13 +2,13 @@
 
 ***
 
-[[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_gdp.png|alt=plot1]]
+[[https://github.com/npoet/336-Data-Essays/blob/master/essay1/images/elec_gdp.png|alt=plot1]]
 
 The above scatter plot demonstrates a clear correlation between Electricity Consumption and GDP. The data points in the plot follow a general linear pattern, suggesting that higher levels of Electricity consumption per capita indicates a higher per capita GDP level. Upon further analysis, we find that the GDP and Electricity Consumption data has a very high Pearson Correlation of 0.70 (with a low p-value of 4.09e-27). This proves a (statistically significant) strong positive relationship between the two variables. The cause of this relationship, on the surface, appears to be simple math. To use more and more energy per capita requires more GDP per capita, as the additional energy costs more. However, per capita GDP growth is not necessarily the same as income growth. Income inequality has assured that a majority of the population may not see any benefits from an increase in GDP, though the per capita figure may rise. As shown in the figure below, [[http://lanekenworthy.files.wordpress.com/2008/09/slowincomegrowth-figure1-version1.png|align="right"]] GDP growth closely mirrored wage growth in the United States from 1945 to 1970 (CITE). Though a variety of postwar conditions certainly contributed to this, rising inequality reintroduced by recession in the '70s helped wage growth to slow and remain fairly stagnant, while GDP continues to grow at a higher rate. 
 
 ***
 
-[[https://github.com/npoet/336-Data-Essays/blob/master/images/elec_dem.png|alt=plot2]]
+[[https://github.com/npoet/336-Data-Essays/blob/master/essay1/images/elec_dem.png|alt=plot2]]
 
 The plot of Electricity Consumption against Democratic Level yields very different results. There seems to be little linear correlation demonstrated between the two variables, though we find a higher concentration of countries with near-10 Democratic Level near the upper end of Electricity Consumption. Looking at the lower-right portion of the plot, there are 17 countries at or below a Democratic Level of 0 that use greater than 1000 mWh per capita.
 
